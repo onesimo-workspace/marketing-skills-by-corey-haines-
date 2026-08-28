@@ -1,0 +1,12 @@
+{
+  "name": "marketing-skills",
+  "description": "Türkçe pazarlama skill'leri — conversion, copywriting, SEO, paid ads, growth. Orijinali Corey Haines (MIT); bu repo Türkçe uyarlamadır.",
+  "version": "1.9.0",
+  "author": {
+    "name": "Ali Rıza Yüksektepe (uyarlama) · Corey Haines (orijinal)"
+  },
+  "homepage": "https://github.com/aryuksektepe/marketing-template",
+  "repository": "https://github.com/aryuksektepe/marketing-template",
+  "license": "MIT",
+  "skills": "./skills"
+}
